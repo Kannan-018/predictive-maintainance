@@ -1,0 +1,22 @@
+{
+  "name": "predictive-maintenance-system",
+  "version": "1.0.0",
+  "description": "Predictive Maintenance – Anomaly Detection, RUL Prediction & Explainable Alerts",
+  "scripts": {
+    "start:backend": "npm --prefix backend run dev",
+    "start:frontend": "npm --prefix frontend run dev",
+    "start:ml": "ml-service\\venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir ml-service --host 0.0.0.0 --port 8000 --reload",
+    "seed": "npm --prefix backend run seed",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "keywords": [
+    "predictive-maintenance",
+    "anomaly-detection",
+    "rul-prediction",
+    "isolation-forest",
+    "mern-stack",
+    "fastapi"
+  ],
+  "author": "Engineering Team",
+  "license": "MIT"
+}
